@@ -1,7 +1,7 @@
 [
   {
     "id": "MC-TEST-001",
-    "title": "Mission Control 本地链路测试",
+    "title": "Mission Control 测试任务 - in_progress",
     "description": "用于验证 mc-update.sh 能读写 tasks.json",
     "status": "in_progress",
     "priority": "low",
