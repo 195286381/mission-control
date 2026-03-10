@@ -3,10 +3,14 @@
     "id": "MC-TEST-001",
     "title": "Mission Control 本地链路测试",
     "description": "用于验证 mc-update.sh 能读写 tasks.json",
-    "status": "backlog",
+    "status": "in_progress",
     "priority": "low",
     "subtasks": [
-      {"id": "sub_001", "title": "脚本可执行", "done": false}
+      {
+        "id": "sub_001",
+        "title": "脚本可执行",
+        "done": false
+      }
     ],
     "comments": []
   }
